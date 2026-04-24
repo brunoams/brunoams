@@ -42,9 +42,4 @@
   </a>
 </div>
 
-###
-
-![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=jutrhnwvu7xrcythwp8f6zb6w)
-
-###
 </div>
