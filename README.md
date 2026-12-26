@@ -1,45 +1,40 @@
 <div align="center">
-<img align="center" height="165" src="https://camo.githubusercontent.com/62da68eb62b1e5f175f7d1f0191dd89a653d7908feb22d37d4a0ab07365d6791/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4d3967624264396e6244724f5475314d71782f67697068792e676966"  />
 
-<br/>
-<br/>
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <img src="assets/header-light.svg" width="100%" alt="Bruno AMS. Backend em .NET, cloud e Kubernetes" />
+</picture>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="30" alt="go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="30" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" height="30" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="30" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-</div>
+### Linguagens
 
-###
+<p>
+  <img src="assets/icons/csharp.svg" height="40" alt="C#" title="C#" />&nbsp;&nbsp;
+  <img src="assets/icons/go.svg" height="40" alt="Go" title="Go" />&nbsp;&nbsp;
+  <img src="assets/icons/python.svg" height="40" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img src="assets/icons/typescript.svg" height="40" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
+  <img src="assets/icons/javascript.svg" height="40" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+</p>
 
-<div align="center">
-  <a href="https://www.instagram.com/br.silva.ams" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/brunoams" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+### Cloud e infraestrutura
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/amazonwebservices-dark.svg" /><img src="assets/icons/amazonwebservices.svg" height="40" alt="AWS" title="AWS" /></picture>&nbsp;&nbsp;
+  <img src="assets/icons/azure.svg" height="40" alt="Azure" title="Azure" />&nbsp;&nbsp;
+  <img src="assets/icons/kubernetes.svg" height="40" alt="Kubernetes" title="Kubernetes" />&nbsp;&nbsp;
+  <img src="assets/icons/docker.svg" height="40" alt="Docker" title="Docker" />&nbsp;&nbsp;
+  <img src="assets/icons/git.svg" height="40" alt="Git" title="Git" />&nbsp;&nbsp;
+</p>
+
+### Dados
+
+<p>
+  <img src="assets/icons/mongodb.svg" height="40" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;
+  <img src="assets/icons/microsoftsqlserver.svg" height="40" alt="SQL Server" title="SQL Server" />&nbsp;&nbsp;
+</p>
+
+<br />
+
+<a href="https://www.linkedin.com/in/brunoams"><img src="assets/linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
+<a href="https://www.instagram.com/br.silva.ams"><img src="assets/instagram.svg" height="40" alt="Instagram" /></a>
 
 </div>
